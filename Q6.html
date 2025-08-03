@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Chapter 6-9</h1>
+    <h3>Question 6</h3>
+
+    <script>
+
+        let sub1 = prompt("enter name of first subject:")
+        let sub2 = prompt("enter name of second subject:")
+        let sub3 = prompt("enter name of third subject:")
+
+        let s1mark = Number(prompt("Enter obtained marks of first subject: "))
+        let s2mark = Number(prompt("Enter obtained marks of second subject: "))
+        let s3mark = Number(prompt("Enter obtained marks of third subject: "))
+
+        let total = 100
+
+        document.write(
+            "<table>" +
+        "<tr>" +
+            "<td>" + "Subject" + "</td>" +
+            "<td>" + "Total" + "</td>" +
+            "<td>" + "Obt. marks" + "</td>" + 
+            "<td>" + "Percentage" + "</td>" +
+        "</tr>" +
+        "<tr>" +
+            "<td>" + sub1 + "</td>" +
+            "<td>" + total + "</td>" +
+            "<td>" + s1mark + "</td>" +
+            "<td>" + (s1mark*100)/total , "%" + "</td>" +
+        "</tr>" +
+        "<tr>" +
+            "<td>" + sub2 + "</td>" +
+            "<td>" + total + "</td>" +
+            "<td>" + s2mark + "</td>" +
+            "<td>" + (s2mark*100)/total , "%"  + "</td>" +
+        "</tr>" +
+
+        "<tr>" +
+            "<td>" + sub3 + "</td>" +
+            "<td>" + total + "</td>" +
+            "<td>" + s3mark + "</td>" +
+            "<td>" + (s3mark*100)/total ,"%"  + "</td>" +
+        "</tr>" +
+   "</table>"
+    )
+
+    </script>
+</body>
+</html>

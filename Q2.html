@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Chapter 6-9</h1>
+    <h3>Question 2</h3>
+
+    <script>
+        
+        var b = 2;
+        var c = 1;
+        var result = --b;
+        document.write("Output at (--b) is: ",result,"<br>","<br>")
+
+        var result = result - --c;
+        document.write("Output at (--b - --c) is: ",result,"<br>","<br>")
+
+        var result =  result + ++c;
+        document.write("Output at (--b - --c + ++c) is: ",result,"<br>","<br>")
+
+        var result =  result + c--;
+        document.write("Output at (--b - --c + ++c + c--) is: ",result + c--,"<br>","<br>")
+
+        document.write("Now b is: ",b,"<br>")
+        document.write("Now c is: ",c,"<br>")
+        document.write("Now result is: ",result,"<br>")
+
+    </script>
+
+</body>
+</html>
